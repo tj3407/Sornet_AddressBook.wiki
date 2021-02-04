@@ -33,7 +33,7 @@ Menu
 ## Working Screenshots
 ![Read from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-A.png)
 ![List from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-B.png)
-![Add an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-B.png)
+![Add an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-A.png)
 ![List after adding entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-B.png)
 ![Remove entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D3-A.png)
 ![List after removing](http://csweb01.csueastbay.edu/~bc9762/assets/images/D3-B.png)
