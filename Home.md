@@ -33,4 +33,4 @@ Menu
 ## Working Screenshots
 
 ## Commit History
-![http://csweb01.csueastbay.edu/~bc9762/assets/images/commit_history.png](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit_history.png)
+![Commit History](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit_history.png)
