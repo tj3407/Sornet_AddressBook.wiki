@@ -31,6 +31,14 @@ Menu
 ![Address Book UML](http://csweb01.csueastbay.edu/~bc9762/assets/images/AddressBookUML.png)
 
 ## Working Screenshots
+![Read from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-A.png)
+![List from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-B.png)
+![Add an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-B.png)
+![List after adding entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-B.png)
+![Remove entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D3-A.png)
+![List after removing](http://csweb01.csueastbay.edu/~bc9762/assets/images/D3-B.png)
+![Find an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D4.png)
+![Quit application](http://csweb01.csueastbay.edu/~bc9762/assets/images/D5.png)
 
 ## Commit History
 ![Commit History](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit_history.png)
