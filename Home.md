@@ -3,7 +3,7 @@
 ## Description
 
 ## JavaDoc URL
-[https://github.com/tj3407/Sornet_AddressBook](https://github.com/tj3407/Sornet_AddressBook)
+[http://csweb01.csueastbay.edu/~bc9762/javadoc](http://csweb01.csueastbay.edu/~bc9762)
 
 ## UML Design
 ![Address Book UML](http://csweb01.csueastbay.edu/~bc9762/assets/images/AddressBookUML.png)
