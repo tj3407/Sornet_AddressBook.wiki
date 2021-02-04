@@ -1,6 +1,28 @@
 # Address Book Application
 
 ## Description
+This is a fully functional application that creates an instance of an Address Book where users can perform certain operations against. Operations include adding an entry, removing an entry, reading an entry from a file, finding an entry and listing an entry. 
+
+On application start, the user is prompted for a list of options to perform any of the operations on an Address Book instance. The user is allowed to perform any number of operations until the option to quit is chosen.
+
+Since the AddressBook collection can have any number of entries, this application uses an ArrayList to store address entries in order to take advantage of its dynamic sizing properties. Also with an ArrayList, the following runtime can be achieved:
+
+add: O(1) - constant time
+remove: O(n) - linear time
+find: O(n) - linear time
+
+### List of Classes
+AddressBookApplication
+- class which contains the main application to run the app
+
+AddressBook
+- class which creates an instance of an AddressBook collection and methods to perform operations against the collection
+
+AddressEntry
+- class which creates an instance of a single AddressEntry that will be added to an AddressBook collection
+
+Menu
+- class which contains the prompts for retrieving AddressEntry from the user via System input
 
 ## JavaDoc URL
 [http://csweb01.csueastbay.edu/~bc9762/javadoc](http://csweb01.csueastbay.edu/~bc9762)
