@@ -1,6 +1,7 @@
 # Address Book Application
 
 ## A. Description
+### State of System
 This is a fully functional application that creates an instance of an Address Book where users can perform certain operations against. Operations include adding an entry, removing an entry, reading an entry from a file, finding an entry and listing an entry. 
 
 On application start, the user is prompted for a list of options to perform any of the operations on an Address Book instance. The user is allowed to perform any number of operations until the option to quit is chosen.
