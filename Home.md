@@ -1,6 +1,6 @@
 # Address Book Application
 
-## Description
+## A. Description
 This is a fully functional application that creates an instance of an Address Book where users can perform certain operations against. Operations include adding an entry, removing an entry, reading an entry from a file, finding an entry and listing an entry. 
 
 On application start, the user is prompted for a list of options to perform any of the operations on an Address Book instance. The user is allowed to perform any number of operations until the option to quit is chosen.
@@ -24,13 +24,13 @@ AddressEntry
 Menu
 - class which contains the prompts for retrieving AddressEntry from the user via System input
 
-## JavaDoc URL
+## B. JavaDoc URL
 [http://csweb01.csueastbay.edu/~bc9762/javadoc](http://csweb01.csueastbay.edu/~bc9762/javadoc)
 
-## UML Design
+## C. UML Design
 ![Address Book UML](http://csweb01.csueastbay.edu/~bc9762/assets/images/AddressBookUML.png)
 
-## Working Screenshots
+## D. Working Screenshots
 ![Read from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-A.png)
 ![List from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-B.png)
 ![Add an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D2-A.png)
@@ -40,5 +40,7 @@ Menu
 ![Find an entry](http://csweb01.csueastbay.edu/~bc9762/assets/images/D4.png)
 ![Quit application](http://csweb01.csueastbay.edu/~bc9762/assets/images/D5.png)
 
-## Commit History
+## E. Commit History
 ![Commit History](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit_history.png)
+
+## F. Demo
