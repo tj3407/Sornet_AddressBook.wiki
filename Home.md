@@ -29,7 +29,7 @@ Menu
 [http://csweb01.csueastbay.edu/~bc9762/javadoc](http://csweb01.csueastbay.edu/~bc9762/javadoc)
 
 ## C. UML Design
-![Address Book UML](http://csweb01.csueastbay.edu/~bc9762/assets/images/AddressBookUML.png)
+![Address Book UML](http://csweb01.csueastbay.edu/~bc9762/assets/images/UMLClassDiagram.png)
 
 ## D. Working Screenshots
 ![Read from file](http://csweb01.csueastbay.edu/~bc9762/assets/images/D1-A.png)
