@@ -46,7 +46,6 @@ Menu
 ![Commit History 2](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history2.png)
 ![Commit History 3](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history3.png)
 ![Commit History 4](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history4.png)
-![Commit History 5](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history5.png)
 
 ## F. Demo
 [Youtube Presentation](https://youtu.be/bGhzHYtVRDw)
