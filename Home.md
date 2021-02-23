@@ -42,6 +42,7 @@ Menu
 ![Quit application](http://csweb01.csueastbay.edu/~bc9762/assets/images/D5.png)
 
 ## E. Commit History
+![Commit History](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history6.png)
 ![commit history 1](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history1.png)
 ![Commit History 2](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history2.png)
 ![Commit History 3](http://csweb01.csueastbay.edu/~bc9762/assets/images/commit-history3.png)
